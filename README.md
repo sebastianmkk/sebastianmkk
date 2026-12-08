@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://strsx.com">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:682AE9,100:e60000&height=210&section=header&text=SEBASTIAN%20KO&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Manager,%20AppSec%20%26%20DevSecOps%20%40%20Crypto.com%20%E2%80%A2%20Hong%20Kong&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Sebastian Ko — Manager, AppSec and DevSecOps at Crypto.com, Hong Kong" />
+    <img src="assets/banner.svg" width="100%" alt="Sebastian Ko — Manager, AppSec and DevSecOps at Crypto.com, Hong Kong" />
   </a>
 
   <a href="https://strsx.com">
@@ -76,10 +76,7 @@ sebastian@strsx:~$ fastfetch
 
 <div align="center">
   <a href="https://github.com/sebastianmkk">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=sebastianmkk&show_icons=true&count_private=true&bg_color=0d1117&title_color=682AE9&icon_color=3cb878&text_color=c9d1d9&border_color=682AE9" alt="Sebastian Ko's GitHub stats" />
-  </a>
-  <a href="https://github.com/sebastianmkk">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sebastianmkk&layout=compact&bg_color=0d1117&title_color=682AE9&text_color=c9d1d9&border_color=682AE9" alt="Sebastian Ko's top languages" />
+    <img src="https://streak-stats.demolab.com?user=sebastianmkk&theme=dark&hide_border=true&background=0D1117&stroke=682AE9&ring=682AE9&fire=e60000&currStreakNum=FFFFFF&currStreakLabel=3CB878&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="Sebastian Ko's GitHub streak" />
   </a>
 </div>
 
