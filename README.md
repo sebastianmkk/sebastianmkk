@@ -101,4 +101,4 @@ sebastian@strsx:~$ exit
 Connection to strsx.com closed.
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:682AE9,100:e60000&height=96&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
