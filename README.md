@@ -43,15 +43,7 @@ I'm **Sebastian Ko**, a developer, reviewer and pentester based in Hong Kong. I 
 
 ---
 
-## 🚀 Featured Projects
 
-| Project | Stack / Type | What it does |
-| :--- | :--- | :--- |
-| [**oott**](https://github.com/sebastianmkk/oott) | Go · Pentesting | Go offensive toolkit for pentesters — subdomain, web, secret, and email scanning. |
-| [**tech-tracer**](https://github.com/sebastianmkk/tech-tracer) | Chrome Extension | Network traffic monitoring and resource visualization extension, available on the Chrome Web Store. |
-| [**strsx.com**](https://strsx.com) · [source](https://github.com/sebastianmkk/sebastianmkk) | Vue 3 · Web | Personal site and [resume console](https://www.strsx.com/resume-console) — Vue 3 source hosted in this repo. |
-
----
 
 ## 🧰 Arsenal
 
