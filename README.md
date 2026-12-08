@@ -1,35 +1,33 @@
-<div align="center">
-  <a href="https://strsx.com">
-    <img src="assets/banner.svg" width="100%" alt="Sebastian Ko — Manager, AppSec and DevSecOps, Hong Kong" />
-  </a>
+# Sebastian Ko ☆
 
-  <a href="https://strsx.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1200&color=3CB878&center=true&vCenter=true&width=680&height=30&lines=%24+whoami+%E2%80%94+Developer%2C+Reviewer+%26+Pentester" alt="Developer, Reviewer & Pentester" />
-  </a>
+> *"Developer, Reviewer & Pentester. I created many things, and I hope you can use them anyway."*
 
-  <p><em>"Developer, Reviewer &amp; Pentester. I created many things, and I hope you can use them anyway."</em></p>
-</div>
+## 👋 Hi there
+
+I'm **Sebastian Ko**, a developer, reviewer and pentester based in Hong Kong. I spend my days reviewing code, breaking systems (responsibly), and building tools I hope others can put to good use.
+
+- **Role:** Manager, AppSec & DevSecOps — application security, architecture code review, and DevSecOps automation.
+- **Location:** Hong Kong.
+- **Focus:** AI/LLM security testing, red teaming & EDR evasion, web & mobile pentesting, and cloud security (AWS/Azure).
+- **Interests:** Open-source security tooling, Chrome extensions, offensive security challenges, and interactive web projects.
+- **Links:** [strsx.com](https://strsx.com) · [Resume Console](https://www.strsx.com/resume-console) · [LinkedIn](https://www.linkedin.com/in/sebastian-ko/) · [Email](mailto:sebastian.ko.dv@gmail.com)
 
 ---
 
-## 💻 `$ fastfetch`
+## 📊 GitHub Stats
 
-```text
-sebastian@strsx:~$ fastfetch
-        *
-       / \
-      /   \      sebastian@strsx.com
-     /     \     --------------------------
-    /       \    Role     | Manager, AppSec & DevSecOps
-   /         \   Location | Hong Kong
-  *-----------*  Focus    | Offensive AI · Red Team · AppSec
-   \         /   Arsenal  | Go · Python · Burp · Nuclei
-    \       /    Web      | https://strsx.com
-     *     *     Resume   | strsx.com/resume-console
-      \   /
-       \ /
-        *
-```
+<div align="center">
+  <a href="https://github.com/sebastianmkk">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sebastianmkk&theme=tokyonight" width="700" alt="Sebastian Ko's GitHub profile details" />
+  </a>
+  <br />
+  <a href="https://github.com/sebastianmkk">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sebastianmkk&theme=tokyonight" width="345" alt="Sebastian Ko's GitHub stats" />
+  </a>
+  <a href="https://github.com/sebastianmkk">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sebastianmkk&theme=tokyonight" width="345" alt="Sebastian Ko's top languages by commit" />
+  </a>
+</div>
 
 ---
 
@@ -47,11 +45,11 @@ sebastian@strsx:~$ fastfetch
 
 ## 🚀 Featured Projects
 
-| Project | What it does |
-| :--- | :--- |
-| [**oott**](https://github.com/sebastianmkk/oott) | Go offensive toolkit for pentesters — subdomain, web, secret and email scanning. |
-| [**tech-tracer**](https://github.com/sebastianmkk/tech-tracer) | Chrome extension that maps network traffic and resource relationships. |
-| [**strsx.com**](https://strsx.com) · [source](https://github.com/sebastianmkk/sebastianmkk) | My interactive terminal-style portfolio — Vue 3, AI chatbot. |
+| Project | Stack / Type | What it does |
+| :--- | :--- | :--- |
+| [**oott**](https://github.com/sebastianmkk/oott) | Go · Pentesting | Go offensive toolkit for pentesters — subdomain, web, secret, and email scanning. |
+| [**tech-tracer**](https://github.com/sebastianmkk/tech-tracer) | Chrome Extension | Network traffic monitoring and resource visualization extension, available on the Chrome Web Store. |
+| [**strsx.com**](https://strsx.com) · [source](https://github.com/sebastianmkk/sebastianmkk) | Vue 3 · Web | Personal site and [resume console](https://www.strsx.com/resume-console) — Vue 3 source hosted in this repo. |
 
 ---
 
@@ -72,33 +70,14 @@ sebastian@strsx:~$ fastfetch
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/sebastianmkk">
-    <img src="https://streak-stats.demolab.com?user=sebastianmkk&theme=dark&hide_border=true&background=0D1117&stroke=682AE9&ring=682AE9&fire=e60000&currStreakNum=FFFFFF&currStreakLabel=3CB878&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="Sebastian Ko's GitHub streak" />
-  </a>
-</div>
-
----
-
 ## 📡 Contact
+
+Open to connecting on AppSec, offensive AI, DevSecOps, and open-source security tooling — feel free to reach out.
 
 <p>
   <a href="https://strsx.com"><img src="https://img.shields.io/badge/Website-strsx.com-682AE9?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=ffffff" alt="Website: strsx.com" /></a>
-  <a href="https://www.strsx.com/resume-console"><img src="https://img.shields.io/badge/Resume-console-3cb878?style=flat-square&labelColor=0d1117&logo=readdotcv&logoColor=ffffff" alt="Resume" /></a>
+  <a href="https://www.strsx.com/resume-console"><img src="https://img.shields.io/badge/Resume-console-3cb878?style=flat-square&labelColor=0d1117&logo=readdotcv&logoColor=ffffff" alt="Resume Console" /></a>
   <a href="https://www.linkedin.com/in/sebastian-ko/"><img src="https://img.shields.io/badge/LinkedIn-in%2Fsebastian--ko-3cb878?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=ffffff" alt="LinkedIn: in/sebastian-ko" /></a>
   <a href="mailto:sebastian.ko.dv@gmail.com"><img src="https://img.shields.io/badge/Email-sebastian.ko.dv%40gmail.com-e60000?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=ffffff" alt="Email: sebastian.ko.dv@gmail.com" /></a>
   <a href="https://github.com/sebastianmkk"><img src="https://img.shields.io/badge/GitHub-%40sebastianmkk-682AE9?style=flat-square&labelColor=0d1117&logo=github&logoColor=ffffff" alt="GitHub: @sebastianmkk" /></a>
 </p>
-
----
-
-
-
-```console
-sebastian@strsx:~$ exit
-Connection to strsx.com closed.
-```
-
-<img src="assets/footer.svg" width="100%" alt="" />
