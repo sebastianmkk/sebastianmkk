@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://strsx.com">
-    <img src="assets/banner.svg" width="100%" alt="Sebastian Ko — Manager, AppSec and DevSecOps at Crypto.com, Hong Kong" />
+    <img src="assets/banner.svg" width="100%" alt="Sebastian Ko — Manager, AppSec and DevSecOps, Hong Kong" />
   </a>
 
   <a href="https://strsx.com">
@@ -21,12 +21,12 @@ sebastian@strsx:~$ fastfetch
       /   \      sebastian@strsx.com
      /     \     --------------------------
     /       \    Role     | Manager, AppSec & DevSecOps
-   /         \   Org      | Crypto.com
-  *-----------*  Location | Hong Kong
-   \         /   Focus    | Offensive AI · Red Team · AppSec
-    \       /    Arsenal  | Go · Python · Burp · Nuclei
-     *     *     Web      | https://strsx.com
-      \   /      Resume   | strsx.com/resume-console
+   /         \   Location | Hong Kong
+  *-----------*  Focus    | Offensive AI · Red Team · AppSec
+   \         /   Arsenal  | Go · Python · Burp · Nuclei
+    \       /    Web      | https://strsx.com
+     *     *     Resume   | strsx.com/resume-console
+      \   /
        \ /
         *
 ```
