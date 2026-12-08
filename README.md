@@ -36,7 +36,7 @@ sebastian@strsx:~$ fastfetch
 ## 🏆 Achievements
 
 <p>
-  <img src="https://img.shields.io/badge/HTB-COAE%20(Oct%202026)-3cb878?style=flat-square&labelColor=0d1117&logo=hackthebox&logoColor=3cb878" alt="HTB Certified Offensive AI Expert (Oct 2026)" />
+  <img src="https://img.shields.io/badge/HTB-COAE-3cb878?style=flat-square&labelColor=0d1117&logo=hackthebox&logoColor=3cb878" alt="HTB Certified Offensive AI Expert" />
   <img src="https://img.shields.io/badge/Black%20Hat%20MEA-2025%20Finalist-e60000?style=flat-square&labelColor=0d1117" alt="Black Hat MEA 2025 Finalist" />
   <img src="https://img.shields.io/badge/HTB-CWEE-3cb878?style=flat-square&labelColor=0d1117&logo=hackthebox&logoColor=3cb878" alt="HTB Certified Web Exploitation Expert" />
   <img src="https://img.shields.io/badge/OffSec-OSCE3%20(OSEP%20%7C%20OSED%20%7C%20OSWE)-e60000?style=flat-square&labelColor=0d1117" alt="OffSec OSCE3 (OSEP, OSED, OSWE)" />
