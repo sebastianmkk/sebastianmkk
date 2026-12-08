@@ -98,7 +98,7 @@ sebastian@strsx:~$ fastfetch
 
 <br />
 
-In addition to rendering this GitHub profile README, [`sebastianmkk/sebastianmkk`](https://github.com/sebastianmkk/sebastianmkk) hosts the **Vue 3** source code for [**strsx.com**](https://strsx.com) — an interactive e-portfolio featuring a dark hacker/cyberpunk aesthetic, an interactive terminal UI, and an AI chatbot.
+In addition to rendering this GitHub profile README, [`sebastianmkk/sebastianmkk`](https://github.com/sebastianmkk/sebastianmkk) hosts the **Vue 3** source code for [**strsx.com**](https://strsx.com) — an interactive e-portfolio featuring a dark hacker/cyberpunk aesthetic, an interactive terminal UI, and an AI chatbot. Site documentation lives in [**README-SITE.md**](https://github.com/sebastianmkk/sebastianmkk/blob/main/README-SITE.md).
 
 - **Design system**: See [DESIGN.md](https://github.com/sebastianmkk/sebastianmkk/blob/main/DESIGN.md) for the color palette, typography, components, and styling guidelines.
 - **Development server**: `npm run serve`
