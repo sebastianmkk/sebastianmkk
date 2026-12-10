@@ -4,7 +4,7 @@
 
 ## 👋 Hi there
 
-I'm **Sebastian Ko**, a developer, reviewer and pentester based in Hong Kong. I spend my days reviewing code, breaking systems (responsibly), and building tools I hope others can put to good use.
+I'm **Sebastian Ko**, a Cybersec Specialist / Penetration Tester based in Hong Kong. I spend my days reviewing code, breaking systems (responsibly), and building tools I hope others can put to good use.
 
 - **Role:** Manager, AppSec & DevSecOps — application security, architecture code review, and DevSecOps automation.
 - **Location:** Hong Kong.
