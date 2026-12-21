@@ -215,25 +215,18 @@
                     <h3><a href="">Security and Software Development Project</a></h3>
                     <time>Present</time>
                     <p><i>This section showcases my contributions to open-source projects</i></p>
+                    <div style="height:6px"></div>
+                    <p><strong><a href="https://github.com/modelcontextprotocol/inspector" target="_blank" class="proj-link">MCP Inspector (modelcontextprotocol/inspector)</a></strong> <span class="print-only">https://github.com/modelcontextprotocol/inspector</span></p>
                     <ul>
-                      <li><strong>MCP Inspector (modelcontextprotocol/inspector)</strong>
-                        <ul>
-                          <li>Official visual testing & debugging tool for the Model Context Protocol ecosystem <b>(10k+ stars)</b>, the standard for MCP server development</li>
-
-                        </ul>
-                      </li>
-                      <li><strong>tech-tracer</strong>
-                        <ul>
-                          <li>Chrome extension for monitoring and analyzing network traffic with detailed resource visualization</li>
-
-                        </ul>
-                      </li>
-                      <li><strong>Reverse-Shell-Multithreaded-Listener</strong>
-                        <ul>
-                          <li>Multithreaded TCP listener for handling concurrent reverse shell connections during red team engagements, enabling efficient C2 session management.</li>
-                        </ul>
-                      </li>
-                      <li><a href="https://github.com/sebastianmkk/" target="_blank">github.com/sebastianmkk</a></li>
+                      <li>Official visual testing & debugging tool for the Model Context Protocol ecosystem <b>(10k+ stars)</b>, the standard for MCP server development</li>
+                    </ul>
+                    <p><strong><a href="https://github.com/sebastianmkk/tech-tracer" target="_blank" class="proj-link">tech-tracer</a></strong> <span class="print-only">https://github.com/sebastianmkk/tech-tracer</span></p>
+                    <ul>
+                      <li>Chrome extension for monitoring and analyzing network traffic with detailed resource visualization</li>
+                    </ul>
+                    <p><strong><a href="https://github.com/sebastianmkk/ARTIFEX" target="_blank" class="proj-link">ARTIFEX — LLM multi-agent autonomous penetration-testing system</a></strong> <span class="print-only">https://github.com/sebastianmkk/ARTIFEX</span></p>
+                    <ul>
+                      <li>planner/worker agent loop, two-graph asset + exploration model with coverage, multi-agent A2A chain analysis, sandboxed tool execution, remote MCP endpoint</li>
                     </ul>
                 </section>
 
@@ -629,6 +622,9 @@ Print styles
   }
   #resume .main article {
     margin-bottom: 0;
+  }
+  #resume a.proj-link:after {
+    content: "";
   }
   body {
     font-size: 11.5px;
