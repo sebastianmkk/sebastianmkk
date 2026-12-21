@@ -40,6 +40,7 @@
             <a href="mailto:sebastian.ko.dv@gmail.com"><h4>sebastian.ko.dv@gmail.com</h4></a>
         </div>
         <Spine />
+        <div class="crt-overlay" aria-hidden="true"></div>
     </main>
 </template>
 

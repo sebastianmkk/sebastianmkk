@@ -6,7 +6,7 @@
 
 I'm **Sebastian Ko**, a **Cybersec Specialist / Penetration Tester** based in Hong Kong. I spend my days reviewing code, breaking systems (responsibly), and building tools I hope others can put to good use.
 
-- **Role:** Manager, AppSec & DevSecOps — application security, architecture code review, and DevSecOps automation.
+- **Role:** AI Pentest & AppSec — AI/LLM security research, red teaming, and application security engineering.
 - **Location:** Hong Kong.
 - **Focus:** AI/LLM security testing, red teaming & EDR evasion, web & mobile pentesting, and cloud security (AWS/Azure).
 - **Interests:** Open-source security tooling, Chrome extensions, offensive security challenges, and interactive web projects.

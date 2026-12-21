@@ -3,7 +3,7 @@
     <div class="typed-text" v-for="(history, index) in typeHistory" :key="index">
         <span v-html="history" />
     </div>
-    <div class="typed-text">{{ typeValue }}
+    <div class="typed-text">{{ displayValue }}
         <span v-if="!isFinish()" class="cursor">&nbsp;</span>
     </div>
 </section> <!-- end auto-type -->
@@ -35,6 +35,17 @@ export default {
             typeValue: '',
             typeArrayIndex: 0,
             charIndex: 0,
+        }
+    },
+    computed: {
+        // Hide markup while a styled line is being typed so raw tags never show.
+        displayValue() {
+            const raw = this.typeValue || '';
+            const lt = raw.lastIndexOf('<');
+            const gt = raw.lastIndexOf('>');
+            let visible = raw;
+            if (lt > gt) visible = raw.slice(0, lt);
+            return visible.replace(/<[^>]*>/g, '');
         }
     },
     methods: {

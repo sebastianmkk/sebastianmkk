@@ -14,17 +14,17 @@ const router = createRouter({
             name: 'strsx',
             component: Home,
             meta: {
-                title: 'strsx.com',
+                title: 'Sebastian Ko — AI Pentest & AppSec | strsx.com',
                 bodyClass: 'page-home',
                 metaTags: [
                     {
                         name: 'description',
-                        content: 'Im Sebastian Ko, I am a developer, code reviewer and penetration tester and this is my eportfolio'
+                        content: 'Sebastian Ko — AI Pentest & AppSec. AI/LLM security research, red teaming and application security. HTB COAE, OSCE3, CISSP.'
                     },
                     // facebook
                     {
                         name: 'og:title',
-                        content: 'strsx.com'
+                        content: 'Sebastian Ko — AI Pentest & AppSec'
                     },
                     {
                         name: 'og:url',
@@ -32,12 +32,12 @@ const router = createRouter({
                     },
                     {
                         name: 'og:description',
-                        content: 'Im Sebastian Ko, I am a developer, code reviewer and penetration tester and this is my eportfolio'
+                        content: 'Sebastian Ko — AI Pentest & AppSec. AI/LLM security research, red teaming and application security. HTB COAE, OSCE3, CISSP.'
                     },
                     // twitter
                     {
                         name: 'twitter:title',
-                        content: 'strsx.com'
+                        content: 'Sebastian Ko — AI Pentest & AppSec'
                     },
                     {
                         name: 'twitter:url',
@@ -45,7 +45,7 @@ const router = createRouter({
                     },
                     {
                         name: 'twitter:description',
-                        content: 'Im Sebastian Ko, I am a frontend creative developer, designer and illustrator and this is my portfolio'
+                        content: 'Sebastian Ko — AI Pentest & AppSec. AI/LLM security research, red teaming and application security. HTB COAE, OSCE3, CISSP.'
                     },
                 ]
             }

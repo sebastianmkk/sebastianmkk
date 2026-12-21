@@ -6,8 +6,7 @@
     <div class="header-container">
       <header class="wrapper clearfix">
         <h1 class="title">Sebastian Ko</h1>
-        <p class="role">Manager, Application Security and DevSecOps</p>
-        <p class="certs">HTB COAE | OSCE3 | CISSP | AI Security</p>
+        <p class="role">AI Pentest &amp; AppSec | HTB COAE | OSCE3 | CISSP</p>
       </header>
     </div>
     <main class="main-container">

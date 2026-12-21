@@ -93,7 +93,8 @@
 </template>
 
 <script setup>
-import { ref, nextTick, onMounted } from 'vue';
+import { ref, nextTick, onMounted, onBeforeUnmount } from 'vue';
+import { on as busOn } from '@/services/bus';
 
 defineOptions({
     name: 'ChatbotWidget'
@@ -228,6 +229,27 @@ const sendMessage = async () => {
         scrollToBottom();
     }
 };
+
+let offChatOpen = null;
+
+const openFromCore = (payload) => {
+    isOpen.value = true;
+    const query = payload && payload.query ? String(payload.query) : '';
+    if (query) userInput.value = query;
+    nextTick(() => {
+        const input = document.getElementById('chatbot-input-field');
+        if (input) input.focus();
+        if (query && payload && payload.send) sendMessage();
+    });
+};
+
+onMounted(() => {
+    offChatOpen = busOn('chat:open', openFromCore);
+});
+
+onBeforeUnmount(() => {
+    if (offChatOpen) offChatOpen();
+});
 </script>
 
 <style lang="scss" scoped>

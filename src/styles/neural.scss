@@ -1,0 +1,153 @@
+/* Neural layer: shared global effects (route veil, card spotlight, print rules). */
+
+body.is-booting {
+    overflow: hidden;
+}
+
+/* ---- route transition sweep ---- */
+.route-veil {
+    position: fixed;
+    inset: 0;
+    z-index: 420;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0;
+
+    &::before,
+    &::after {
+        content: '';
+        position: absolute;
+        opacity: 0;
+    }
+
+    &::before {
+        top: 0;
+        bottom: 0;
+        left: -50%;
+        width: 42%;
+        background: linear-gradient(
+            90deg,
+            transparent,
+            rgba(104, 42, 233, 0.34) 55%,
+            rgba(255, 255, 255, 0.5) 74%,
+            transparent
+        );
+        filter: blur(5px);
+    }
+
+    &::after {
+        inset: 0;
+        background: linear-gradient(90deg, transparent, rgba(230, 0, 0, 0.07), transparent);
+    }
+
+    &.is-active {
+        opacity: 1;
+
+        &::before {
+            opacity: 1;
+            animation: veilSlide 0.62s cubic-bezier(0.3, 0, 0.2, 1) forwards;
+        }
+
+        &::after {
+            opacity: 1;
+            animation: veilFlash 0.55s ease-out forwards;
+        }
+    }
+}
+
+@keyframes veilSlide {
+    0% { left: -50%; }
+    100% { left: 112%; }
+}
+
+@keyframes veilFlash {
+    0% { opacity: 0.85; }
+    100% { opacity: 0; }
+}
+
+/* ---- pointer spotlight on home cards / pills / jobs ---- */
+#home .skill-pill,
+#home .cert-card,
+#home .job {
+    position: relative;
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        background: radial-gradient(
+            170px circle at var(--lx, 50%) var(--ly, 50%),
+            rgba(172, 132, 255, 0.25),
+            transparent 68%
+        );
+        opacity: 0;
+        transition: opacity 0.25s ease;
+    }
+
+    &:hover::after {
+        opacity: 1;
+    }
+}
+
+/* ---- particle name swaps in for the DOM title ---- */
+#intro .iuri {
+    transition: opacity 0.32s ease;
+}
+
+#intro .iuri.is-ghost {
+    opacity: 0;
+}
+
+/* ---- CRT scanlines (resume console) ---- */
+.crt-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 140;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.026) 0,
+        rgba(255, 255, 255, 0.026) 1px,
+        transparent 1px,
+        transparent 3px
+    );
+    mix-blend-mode: overlay;
+    opacity: 0.8;
+    animation: crtFade 5s steps(1) infinite;
+}
+
+@keyframes crtFade {
+    0%, 100% { opacity: 0.85; }
+    47% { opacity: 0.7; }
+    48% { opacity: 1; }
+    49% { opacity: 0.78; }
+}
+
+/* ---- print: no overlay ink ---- */
+@media print {
+    body.is-booting {
+        overflow: visible;
+    }
+
+    .neural-layer,
+    .hud-panel,
+    .hud-beam,
+    .route-veil,
+    .boot,
+    .askbar,
+    .crt-overlay {
+        display: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .route-veil {
+        display: none !important;
+    }
+
+    .crt-overlay {
+        animation: none;
+    }
+}

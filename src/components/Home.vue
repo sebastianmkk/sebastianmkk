@@ -36,6 +36,7 @@ import Experience from "@/components/Home/Experience.vue";
 import Certifications from "@/components/Home/Certifications.vue";
 import Thanks from "@/components/Home/Thanks.vue";
 import Spine from '@/components/Spine.vue';
+import { decodeReveal } from '@/services/decode';
 
 defineProps({
     viewport: Object,
@@ -46,10 +47,27 @@ defineOptions({
 });
 
 const observer = ref(null);
+let spotEl = null;
+
+const onPointerMove = (event) => {
+    const target = event.target;
+    const el = target && target.closest ? target.closest('.cert-card, .skill-pill, .job') : null;
+    if (spotEl && spotEl !== el) {
+        spotEl.style.removeProperty('--lx');
+        spotEl.style.removeProperty('--ly');
+        spotEl = null;
+    }
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    el.style.setProperty('--lx', (event.clientX - rect.left) + 'px');
+    el.style.setProperty('--ly', (event.clientY - rect.top) + 'px');
+    spotEl = el;
+};
 
 onMounted(() => {
     // before leaving the page, in case of refresh
     window.addEventListener("beforeunload", () => window.scroll(0, 0));
+    window.addEventListener("pointermove", onPointerMove, { passive: true });
     
     // Inject transition delays for staggered elements
     document.querySelectorAll('.skill-pill').forEach((el, i) => {
@@ -66,6 +84,17 @@ onMounted(() => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('is-visible');
+                const scene = entry.target;
+                if (scene.classList.contains('scene')) {
+                    const title = scene.querySelector('.title');
+                    if (title) window.setTimeout(() => decodeReveal(title, 760), 300);
+                    // Release the stagger delay so hover transitions stay snappy.
+                    window.setTimeout(() => {
+                        scene.querySelectorAll('.skill-pill, .cert-card, .job').forEach(el => {
+                            el.style.transitionDelay = '';
+                        });
+                    }, 1800);
+                }
             }
         });
     }, { threshold: 0.15 });
@@ -80,6 +109,12 @@ onBeforeUnmount(() => {
         observer.value.disconnect();
     }
     window.removeEventListener("beforeunload", () => window.scroll(0, 0));
+    window.removeEventListener("pointermove", onPointerMove);
+    if (spotEl) {
+        spotEl.style.removeProperty('--lx');
+        spotEl.style.removeProperty('--ly');
+        spotEl = null;
+    }
 });
 </script>
 
