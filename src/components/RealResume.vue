@@ -45,7 +45,7 @@
                     <p></p><ul>
                       <li><b>Engineered real-time prompt injection guardrails</b> via <b>GRPO and Unsloth</b> on open-source SLMs. Achieved <b>95%+ accuracy</b> with <b>sub-100ms latency</b></li>
                       <li><b>Built an AI-powered Bug Bounty Auto-Triaging Platform</b> (LLMs, LangChain) with sandboxed Docker PoC execution and a ChromaDB RAG knowledge base</li>
-                      <li><b>Designed and shipped an autonomous, LLM-driven penetration-testing platform</b> that plans, executes and validates full attack chains (RCE, JWT forgery, SSRF, account takeover, business-logic abuse)</li>
+                      <li><b>Designed and shipped an autonomous, multi-agent LLM-driven penetration-testing platform</b> that plans, executes and validates full attack chains (RCE, JWT forgery, SSRF, account takeover, business-logic abuse)</li>
                       <li><b>Established a repeatable ground-truth benchmark</b> (6 vulnerable reference apps) at ~97% verified detection — exceeding commercial agentic-AI services and 4–7× DAST recall</li>
                       <li><b>Manage and conduct company-wide Red Teaming exercises</b> to assess the overall strength of organizational defenses across the entire network. Uncovered 20+ Critical or High severity issues</li>
                       <li><b>Designed and executed</b> advanced attack simulations that <b>evaded multiple enterprise EDR platforms</b> by leveraging <b>custom encrypted C2 channels</b>, obfuscated payloads and reverse-tunnelling techniques</li>
