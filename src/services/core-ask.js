@@ -43,7 +43,7 @@ const ENTRIES = [
     },
     {
         keys: ['contact', 'email', 'mail', 'reach', 'hire', 'hiring', 'linkedin', 'github', 'phone', 'connect'],
-        answer: 'Email: sebastian.ko.dv@gmail.com · GitHub: github.com/sebastian93921 · LinkedIn: linkedin.com/in/sebastian-ko-65385a12b. There is also a direct mail link fixed to the right edge of every page.',
+        answer: 'Email: sebastian.ko.dv@gmail.com · GitHub: github.com/sebastianmkk · LinkedIn: linkedin.com/in/sebastian-ko-65385a12b. There is also a direct mail link fixed to the right edge of every page.',
     },
     {
         keys: ['project', 'projects', 'research', 'bug bounty', 'hackerone', 'bounty', 'open source'],

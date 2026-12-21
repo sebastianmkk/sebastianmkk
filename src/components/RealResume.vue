@@ -13,7 +13,7 @@
       <div class="main wrapper clearfix">
         <aside id="sidebar">
           <h3 class="no-print">Resume</h3>
-          <p><a href="https://github.com/sebastian93921" target="_blank" class="no-print"><strong>GitHub profile</strong></a></p>
+          <p><a href="https://github.com/sebastianmkk" target="_blank" class="no-print"><strong>GitHub profile</strong></a></p>
           <p><a href="https://strsx.com" class="print-only"><strong>ePortfolio:</strong></a></p>
 
           <p><a class="plain" href="mailto:sebastian.ko.dv@gmail.com" target="_blank">
@@ -233,7 +233,7 @@
                           <li>Multithreaded TCP listener for handling concurrent reverse shell connections during red team engagements, enabling efficient C2 session management.</li>
                         </ul>
                       </li>
-                      <li><a href="https://github.com/sebastian93921/" target="_blank">github.com/sebastian93921</a></li>
+                      <li><a href="https://github.com/sebastianmkk/" target="_blank">github.com/sebastianmkk</a></li>
                     </ul>
                 </section>
 
