@@ -51,7 +51,7 @@
                       <li><b>Designed and executed</b> advanced attack simulations that <b>evaded multiple enterprise EDR platforms</b> by leveraging <b>custom encrypted C2 channels</b>, obfuscated payloads and reverse-tunnelling techniques</li>
                       <li><b>Perform Penetration Tests, Security Code Reviews, and Static analysis (MobSF, Appknox)</b> on Crypto.com Exchange Web and Mobile applications, and internal ITSM tools, <b>with 100% on-time delivery of high-quality, industry standard reports. Lead regular PII hunting and Secrets scanning exercises within the company's cloud-based environment</b></li>
                       <li><b>Research and perform Prompts attack, Restriction bypass, Backdooring the model, and Exfiltration</b> Red Teaming attacks on AI/LLMs projects to identify vulnerabilities and improve overall security</li>
-                      <li><b>Designed, build, and maintain internal SIEM system and security tools</b>, including Security automation, API inventory management system, Ticketing system, and Reporting system, from scratch using .NET, Java, and Go. <b>The tools are used by 2000+ technical employees and security team members, and provide ~2 times faster assessment report construction</b></li>
+                      <li><b>Designed, built, and maintain the internal SIEM and wrote detection rules / alert logic in Sumo Logic and the in-house SIEM</b>, including Security automation, API inventory management system, Ticketing system, and Reporting system, from scratch using .NET, Java, and Go. <b>The tools are used by 2000+ technical employees and security team members, and provide ~2 times faster assessment report construction</b></li>
                       <li><b>Developed and implemented AI-driven security solutions</b>, including an AI-powered PII Hunting System, AI Malware Detection system</li>
                       <li><b>Collaborated with software engineering teams</b> and provided <b>expert security advice, guidance, and DevSecOps training</b></li>
                     </ul>
@@ -93,7 +93,7 @@
                     <time>Sep 2015 - Oct 2016</time>
                     <p><i>Solution Developer</i></p>
                     <p></p><ul>
-                      <li><b>Developed and utilized Pearl script</b> for efficient handling of different types of data, implemented <b>Java application</b> for managing multiple types of incoming CDR flow, and contributed to the development of a Rating System</li>
+                      <li><b>Developed and utilized Perl script</b> for efficient handling of different types of data, implemented <b>Java application</b> for managing multiple types of incoming CDR flow, and contributed to the development of a Rating System</li>
                       <li><b>Managed MVNO Operator Flow control with expertise</b> in Roaming CDR and TAPIN Handling, processing multiple types of CDR files from different sources, and developing batch file and shell script processing programs for efficient data handling</li>
                     </ul>
 
@@ -121,7 +121,7 @@
                 <h2>Education</h2>
 
                 <section>
-                    <h3><a href="">BSc (Hons) Business Information Technology (Second Honour)</a></h3>
+                    <h3><a href="">BSc (Hons) Business Information Technology</a></h3>
                     <time>2014</time>
                     <p><i>Coventry University</i></p>
                 </section>
@@ -138,7 +138,7 @@
             </section>
 
             <section id="certification" class="list">
-                <h2>Related Certification</h2>
+                <h2>Certifications</h2>
 
                 <section>
                     <h3><a href="">AI Security</a></h3>
@@ -194,7 +194,7 @@
                     <time>2025</time>
                     <p><i>Recognized for high-level technical skills and competitive performance in a prestigious security competition.</i></p>
                     <ul>
-                        <li>**Participated in the finals** of the Blackhat MEA 2025 competition.</li>
+                        <li><b>Participated in the finals</b> of the Black Hat MEA 2025 competition.</li>
                         <li>Demonstrated advanced knowledge and skills in various cybersecurity domains against top global talent.</li>
                     </ul>
                 </section>
@@ -232,7 +232,7 @@
                           <li>Multithreaded TCP listener for handling concurrent reverse shell connections during red team engagements, enabling efficient C2 session management.</li>
                         </ul>
                       </li>
-                      <li><a href="https://github.com/sebastian93921/" target="_blank">Click here to visit my GitHub profile</a></li>
+                      <li><a href="https://github.com/sebastian93921/" target="_blank">github.com/sebastian93921</a></li>
                     </ul>
                 </section>
 
@@ -266,6 +266,7 @@
                     <ul>
                         <li><strong>DevSecOps & Data</strong></li>
                         <li>GitHub Actions, Circle CI, ArgoCD</li>
+                        <li>Terraform, CloudFormation, Ansible, Puppet</li>
                         <li>SonarQube, Checkmarx, Semgrep</li>
                         <li>PostgreSQL, MySQL, Oracle SQL</li>
                         <li>InfluxDB, Apache Cassandra</li>
@@ -279,7 +280,7 @@
                 <h2>Civic Participation</h2>
 
                 <section>
-                    <h3><a href="">Hong Kong St. John Ambulance Bridge</a></h3>
+                    <h3><a href="">Hong Kong St. John Ambulance Brigade</a></h3>
                     <p><i>Member</i></p>
                     <ul>
                       <li>As Medical First Responders provide lifesaving first aid and help reduce the risk of further injury or illness</li>
