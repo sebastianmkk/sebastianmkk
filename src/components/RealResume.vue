@@ -22,7 +22,7 @@
           <p><a class="plain" href="tel:+852 6671 0749"><strong>Phone: +852 6671 0749</strong></a></p>
           <p><a href="https://www.linkedin.com/in/sebastian-ko-65385a12b/" target="_blank" class="no-print"><strong>LinkedIn profile</strong></a>
           </p>
-          
+
           <h3>
             <p id="printfriendly">Right-click > Print to print it out.</p>
             <a id="reopen" href="/" >Back to index</a>
@@ -44,16 +44,17 @@
                     <p><i>Manager, Application Security and DevSecOps</i></p>
                     <p></p><ul>
                       <li><b>Engineered real-time prompt injection guardrails</b> via <b>GRPO and Unsloth</b> on open-source SLMs. Achieved <b>95%+ accuracy</b> with <b>sub-100ms latency</b></li>
-                      <li><b>Built an AI-powered Bug Bounty Auto-Triaging Platform</b> utilizing LLMs and LangChain, featuring automated proof-of-concept (POC) sandbox execution via isolated Docker containers and a RAG-based knowledge base chatbot with ChromaDB vector search</li>
-                      <li><b>Designed and shipped an autonomous, LLM-driven penetration-testing platform</b> that plans, executes, and validates full attack chains (RCE, JWT forgery, SSRF, account-takeover, business-logic abuse), with captured proof-of-concept evidence.</li>
-                      <li><b>Established a repeatable ground-truth benchmark</b> (6 vulnerable reference apps) proving ~97% verified detection — exceeding commercial agentic-AI services and 4–7× the recall of traditional DAST scanners.</li>
+                      <li><b>Built an AI-powered Bug Bounty Auto-Triaging Platform</b> (LLMs, LangChain) with sandboxed Docker PoC execution and a ChromaDB RAG knowledge base</li>
+                      <li><b>Designed and shipped an autonomous, LLM-driven penetration-testing platform</b> that plans, executes and validates full attack chains (RCE, JWT forgery, SSRF, account takeover, business-logic abuse)</li>
+                      <li><b>Established a repeatable ground-truth benchmark</b> (6 vulnerable reference apps) at ~97% verified detection — exceeding commercial agentic-AI services and 4–7× DAST recall</li>
                       <li><b>Manage and conduct company-wide Red Teaming exercises</b> to assess the overall strength of organizational defenses across the entire network. Uncovered 20+ Critical or High severity issues</li>
                       <li><b>Designed and executed</b> advanced attack simulations that <b>evaded multiple enterprise EDR platforms</b> by leveraging <b>custom encrypted C2 channels</b>, obfuscated payloads and reverse-tunnelling techniques</li>
-                      <li><b>Perform Penetration Tests, Security Code Reviews, and Static analysis (MobSF, Appknox)</b> on Crypto.com Exchange Web and Mobile applications, and internal ITSM tools, <b>with 100% on-time delivery of high-quality, industry standard reports. Lead regular PII hunting and Secrets scanning exercises within the company's cloud-based environment</b></li>
+                      <li><b>Perform Penetration Tests, Security Code Reviews, and Static analysis (MobSF, Appknox)</b> on Crypto.com Exchange Web and Mobile applications and internal ITSM tools, <b>with 100% on-time delivery of industry standard reports</b></li>
+                      <li><b>Lead regular PII hunting and Secrets scanning</b> exercises within the company's cloud-based environment</li>
                       <li><b>Research and perform Prompts attack, Restriction bypass, Backdooring the model, and Exfiltration</b> Red Teaming attacks on AI/LLMs projects to identify vulnerabilities and improve overall security</li>
-                      <li><b>Designed, built, and maintain the internal SIEM and wrote detection rules / alert logic in Sumo Logic and the in-house SIEM</b>, including Security automation, API inventory management system, Ticketing system, and Reporting system, from scratch using .NET, Java, and Go. <b>The tools are used by 2000+ technical employees and security team members, and provide ~2 times faster assessment report construction</b></li>
-                      <li><b>Developed and implemented AI-driven security solutions</b>, including an AI-powered PII Hunting System, AI Malware Detection system</li>
-                      <li><b>Collaborated with software engineering teams</b> and provided <b>expert security advice, guidance, and DevSecOps training</b></li>
+                      <li><b>Designed, built, and maintain the internal SIEM; wrote detection rules / alert logic in Sumo Logic and the in-house SIEM</b>; built security automation, API inventory, ticketing and reporting systems from scratch (.NET, Java, Go) — <b>used by 2000+ employees, ~2× faster report construction</b></li>
+
+
                     </ul>
 
                     <p></p>
@@ -66,8 +67,8 @@
                     <p><i>Solution Consultant</i></p>
                     <p></p><ul>
                       <li><b>Assisted in system design</b> and played an integral role in drafting requirements based on RFP specifications</li>
-                      <li><b>Provided technical expertise, offering innovative solutions and valuable recommendations</b> to address complex challenges</li>
-                      <li><b>Collaborated</b> effectively with colleagues, actively contributing to the provision of technical design recommendations for successful project implementation</li>
+
+
                     </ul>
 
                     <p></p>
@@ -79,9 +80,9 @@
                     <time>Oct 2016 - Nov 2020</time>
                     <p><i>Senior System Engineer</i></p>
                     <p></p><ul>
-                      <li><b>Manage an offshore development team</b> for successful project delivery, contributed to <b>Application performance engineering by increasing 100%+ transaction performances</b> with Grafana, Logstash, Telegraf, and Jolokia, and <b>played a key role in the entire SDLC</b>, including requirement gathering, design, development, and testing</li>
-                      <li><b>Developed application architecture</b> using Kafka, Zookeeper, and Active MQ, and designed and developed an <b>Automated Fare Collection (AFC) system</b> from scratch using Spring Boot, Spring Data JPA, and PostgreSQL. Also, designed and develop an <b>Annotation based auto-generated UI framework</b> for the backend system using AngularJS</li>
-                      <li><b>Built a configurable mock REST API engine</b> using the Go language</li>
+                      <li><b>Manage an offshore development team</b>, increased <b>transaction performance 100%+</b> (Grafana, Logstash, Telegraf, Jolokia), and <b>played a key role across the entire SDLC</b> — requirements, design, development and testing</li>
+                      <li><b>Developed application architecture</b> with Kafka, Zookeeper and ActiveMQ; built an <b>Automated Fare Collection (AFC) system</b> from scratch (Spring Boot, Spring Data JPA, PostgreSQL) and an <b>annotation-based auto-generated UI framework</b> (AngularJS)</li>
+
                     </ul>
 
                     <p></p>
@@ -93,8 +94,8 @@
                     <time>Sep 2015 - Oct 2016</time>
                     <p><i>Solution Developer</i></p>
                     <p></p><ul>
-                      <li><b>Developed and utilized Perl script</b> for efficient handling of different types of data, implemented <b>Java application</b> for managing multiple types of incoming CDR flow, and contributed to the development of a Rating System</li>
-                      <li><b>Managed MVNO Operator Flow control with expertise</b> in Roaming CDR and TAPIN Handling, processing multiple types of CDR files from different sources, and developing batch file and shell script processing programs for efficient data handling</li>
+                      <li><b>Developed and utilized Perl script</b> for handling multiple data types, <b>Java application</b> for CDR flow management, and contributed to a Rating System</li>
+
                     </ul>
 
                     <p></p>
@@ -106,8 +107,8 @@
                     <time>Sep 2014 - Aug 2015</time>
                     <p><i>Analysis Programmer I</i></p>
                     <p></p><ul>
-                      <li><b>Optimized the Mobile Billing System, enhanced the provisioning processor, developed calculations</b> for Data Plan and Roaming Service, and <b>designed/implemented</b> a server for handling SMS messages</li>
-                      <li><b>Implemented PDP (Packet Data Protocol) processor</b> for GPRS/HSDPA network, managed <b>systems processing around 30k+ customer transactions daily with stable performance</b>, and developed SOAP-based APIs for seamless integration</li>
+
+                      <li><b>Implemented a PDP (Packet Data Protocol) processor</b> for GPRS/HSDPA, <b>processing 30k+ customer transactions daily</b>, and developed SOAP-based APIs</li>
                     </ul>
 
                     <p></p>
@@ -195,7 +196,7 @@
                     <p><i>Recognized for high-level technical skills and competitive performance in a prestigious security competition.</i></p>
                     <ul>
                         <li><b>Participated in the finals</b> of the Black Hat MEA 2025 competition.</li>
-                        <li>Demonstrated advanced knowledge and skills in various cybersecurity domains against top global talent.</li>
+
                     </ul>
                 </section>
 
@@ -206,7 +207,7 @@
                     <ul>
                       <li><b>Identified and reported security vulnerabilities</b>, contributing to the improvement of software and systems</li>
                       <li><b>Specialized in identifying and reporting security vulnerabilities, with a focus on Improper Access Control, XSS, and Race Condition Attacks</b></li>
-                      <li>Demonstrated strong understanding of web application security and ethical hacking techniques</li>
+
                     </ul>
                 </section>
 
@@ -218,13 +219,13 @@
                       <li><strong>MCP Inspector (modelcontextprotocol/inspector)</strong>
                         <ul>
                           <li>Official visual testing & debugging tool for the Model Context Protocol ecosystem <b>(10k+ stars)</b>, the standard for MCP server development</li>
-                          <li>Contributed improvements to the inspector's functionality and developer experience</li>
+
                         </ul>
                       </li>
                       <li><strong>tech-tracer</strong>
                         <ul>
                           <li>Chrome extension for monitoring and analyzing network traffic with detailed resource visualization</li>
-                          <li>Helps pentesters trace API calls and debug web application traffic in real-time</li>
+
                         </ul>
                       </li>
                       <li><strong>Reverse-Shell-Multithreaded-Listener</strong>
@@ -337,7 +338,7 @@ onMounted(() => {
       errorCorrectionLevel: 'H'
     }
   });
-  
+
   if (qrContainer.value) {
     qrCode.append(qrContainer.value);
   }
@@ -571,17 +572,17 @@ Print styles
 
 #resume .main {
   padding: 0;
-  
+
   article {
     margin-bottom: 64px; }
-  
+
   article h1 {
       font-size: 2em; }
 
   aside {
     color: white;
     padding: 10px 2% 15px; }
-  
+
   p {
     font-weight: 400;
     margin-bottom: 0;}
@@ -596,7 +597,41 @@ Print styles
 
 @media print {
   @page {
-    margin: 0.5in;
+    margin: 0.45in;
+  }
+  #resume .main h2 {
+    font-size: 1.34em;
+    margin-top: 14px;
+    margin-bottom: 2px;
+  }
+  #resume .main h3 {
+    font-size: 1.1em;
+    margin-top: 5px;
+    margin-bottom: 1px;
+  }
+  #resume .list section {
+    font-size: 11.2px;
+    line-height: 1.3;
+    margin-left: 0.5em;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  #resume .list ul {
+    padding-left: 1.1em;
+    margin-bottom: 0.3em;
+  }
+  #resume .skill-set {
+    font-size: 11.2px;
+    margin-bottom: 8px;
+  }
+  #resume .main p {
+    margin-bottom: 0.1em;
+  }
+  #resume .main article {
+    margin-bottom: 0;
+  }
+  body {
+    font-size: 11.5px;
   }
   .qr-border {
     position: absolute;
